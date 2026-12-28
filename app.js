@@ -14,6 +14,9 @@ app.use(express.json());
 app.post("/echo",(req,res)=>{
     res.status(201).json(req.body);
 });
+app.post("/echo", (req, res) => {
+    res.status(201).json(req.body);
+});
 app.get("/products/:id",(req,res)=>{
     const id=Number(req.params.id);
     if(id===1 || id===2 || id===3){
